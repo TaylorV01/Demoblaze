@@ -1,0 +1,37 @@
+Conclusiones de la automatización E2E DemoBlazeblaze
+
+Dentro de la automatización realizada para el flujo de compra en la plataforma DemoBlaze se utilizó
+Selenium WebDriver con Python como una suite de pruebas para cubrir el proceso, a su vez se utilizó
+un entorno virtual para optimizar la funcionalidad en las pruebas realizadas.
+
+Hallazgos
+
+Uso de una estructura HTML de la plataforma con IDs y clases consistentes
+Uso de JavaScript para interacciones dinámicas
+Modal de bootstrap para el formulario de compra
+Carga asíncrona de contenido con esperas explicitas
+Elementos que aparecen y desaparecen en base al estado
+Tiempos de respuesta variables del servidor
+
+
+Gestión de Estados y Sincronización
+
+La App usaba AJAX para cargar productos y los modales/alertas de confirmación necesitaban tiempo para aparecer completamente para lo cual
+se utilizaron soluciones como combinaciones de espera de tiempos, manejo de alertas de JavaScript, Verificación de estado de elementos, Screenshoots automáticos.
+
+Métricas de rendimiento (200 mb de internet, 16 gb ded ram, CPU:Ryzen 5 3400g GPU: RTX 2060)
+Tiempos de ejecución:
+Carga inicial de la pagina - 2 a 3 segundos
+Navegación entre productos - 1 a 2 segundos
+Agregar producto al carrito - 1 a 3 segundos
+Carga del carrito - 1 a 3 segundos
+Procesamiento del formulario - 2 a 3 segundos
+Confirmación de compra - 2 a 4 segundos
+tiempo total 15 segundos
+
+Usabilidad
+La página web presenta una clara falta de estándares visuales en una estructura convencional de pagian de compras donde el carrito de compras debe ser mostrado hacia la derecha con un icono respectivo y con la cantidad de objetos en el.
+El apartado de login y sing up deberían ir juntos en un icono de usuario en el lado derecho
+El pie de página es muy poco responsivo
+
+

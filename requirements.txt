@@ -1,0 +1,19 @@
+# Dependencias principales para automatización E2E con Selenium
+selenium==4.15.2
+webdriver-manager==4.0.1
+
+# Dependencias para testing
+pytest==7.4.3
+pytest-html==4.1.1
+
+# Dependencias opcionales (se instalarán si es posible)
+# colorlog==6.8.0
+# allure-pytest==2.13.2
+
+# Dependencias opcionales para manejo de datos (se instalarán si es posible)
+# pandas==2.1.4
+# openpyxl==3.1.2
+
+# Dependencias opcionales para capturas y reportes (se instalarán si es posible)
+# Pillow==10.1.0
+# screenshot==1.1
